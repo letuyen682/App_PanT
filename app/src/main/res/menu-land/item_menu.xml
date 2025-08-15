@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/itThemBanAn"
+        android:title="@string/thembanan">
+    </item>
+
+    <item
+        android:id="@+id/itThemThucDon"
+        android:title="@string/thembanan">
+    </item>
+
+    <item
+        android:id="@+id/itThemNhanVien"
+        android:title="@string/thembanan">
+    </item>
+<!--    &lt;!&ndash; Thêm item Đăng xuất &ndash;&gt;-->
+<!--    <item-->
+<!--        android:id="@+id/itDangXuat"-->
+<!--        android:title="Đăng xuất"-->
+<!--        android:icon="@drawable/dangxuat" />-->
+
+</menu>

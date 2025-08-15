@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorWhite">#FFF</color>
+    <color name="colorGray">#CCC</color>
+    <color name="colorGreen">#1B5E20</color>
+    <color name="colorRed">#BF360C</color>
+    <color name="colorBackground">#68992e</color>
+    <color name="backgroundToolbar">#d77a09</color>
+    <color name="colorBlack">#000</color>
+
+    <color name="backgroundtransparentGreen">#6643A047</color>
+    <color name="backgroundtransparentGray">#F4F4F4</color>
+    <color name="backgroundtransparentBlack">#80000000</color>
+    <color name="hongda">#F8E6C8</color>
+    <color name="cam">#F8D49B</color>
+    <color name="xanhsang">#c9dcf9</color>
+    <color name="hongsang">#f9c9e2</color>
+    <color name="camsang">#fcf4dd</color>
+    <color name="xanhtim">#e8dff5</color>
+
+</resources>

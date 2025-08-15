@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:orientation="vertical"
+    android:background="@color/xanhsang">
+
+    <LinearLayout
+        android:layout_width="490dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="horizontal">
+   <LinearLayout
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/edTenDangNhapDK"
+        android:layout_width="210dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="1dp"
+        android:layout_marginRight="1dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/edittext_background"
+        android:drawableLeft="@drawable/user"
+        android:drawablePadding="10dp"
+        android:hint="@string/tendangnhap"
+        android:padding="@dimen/size10dp"
+        android:singleLine="true"
+        android:textColor="@color/colorBlack"
+        android:textColorHint="@color/colorGray"
+        tools:ignore="Autofill,TextFields" />
+
+    <LinearLayout
+        android:id="@+id/layoutPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="1dp"
+        android:layout_marginRight="1dp"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/edMatKhauDK"
+                android:layout_width="210dp"
+                android:layout_height="40dp"
+                android:layout_marginRight="1dp"
+                android:background="@drawable/edittext_background"
+                android:drawableLeft="@drawable/password"
+                android:drawablePadding="10dp"
+                android:hint="@string/nhapmatkhau"
+                android:padding="@dimen/size10dp"
+                android:password="true"
+                android:textColor="@color/colorBlack"
+                android:textColorHint="@color/colorGray"
+                tools:ignore="Autofill,Deprecated,TextFields" />
+
+            <CheckBox
+                android:id="@+id/chkHienMatKhau"
+                android:layout_width="84dp"
+                android:layout_height="wrap_content"
+                android:text="Hiện"
+                android:textColor="@color/colorBlack" />
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/edNhapLaiMatKhauDN"
+            android:layout_width="210dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edittext_background"
+            android:drawableLeft="@drawable/password"
+            android:drawablePadding="10dp"
+            android:hint="Nhập lại mật khẩu"
+            android:inputType="textPassword"
+            android:padding="@dimen/size10dp"
+            android:textColor="@color/colorBlack"
+            android:textColorHint="@color/colorGray"
+            tools:ignore="Autofill,Deprecated,TextFields" />
+
+    </LinearLayout>
+   </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+    <RadioGroup
+        android:id="@+id/rgGioiTinhDK"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="30dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rdNam"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/size10dp"
+            android:checked="true"
+            android:text="Nam"
+            android:textColor="@color/colorBlack" />
+
+        <RadioButton
+            android:id="@+id/rdNu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nữ"
+            android:textColor="@color/colorBlack" />
+
+    </RadioGroup>
+
+    </LinearLayout>
+        <EditText
+            android:id="@+id/edNgaySinhDK"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginRight="30dp"
+            android:layout_marginTop="10dp"
+
+            android:drawableLeft="@drawable/calendar"
+            android:drawablePadding="@dimen/size10dp"
+            android:editable="false"
+            android:focusable="false"
+            android:hint="@string/ngaysinh"
+            android:inputType="date"
+            android:padding="@dimen/size10dp"
+            android:textColor="@color/colorBlack"
+            android:textColorHint="@color/colorGray"
+            android:background="@drawable/edittext_background"
+            tools:ignore="Autofill,Deprecated,TextFields" />
+
+            <Spinner
+                android:id="@+id/spinQuyen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp"
+                android:minHeight="48dp"
+                tools:ignore="SpeakableTextPresentCheck" />
+    </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="518dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginRight="20dp"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/edSDT"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="30dp"
+            android:background="@drawable/edittext_background"
+            android:drawableLeft="@drawable/phonenumber"
+            android:drawablePadding="@dimen/size10dp"
+            android:hint="@string/sodienthoai"
+            android:inputType="phone"
+            android:padding="@dimen/size10dp"
+            android:textColor="@color/colorBlack"
+            android:textColorHint="@color/colorGray"
+            tools:ignore="Autofill,Deprecated,TextFields" />
+
+        <EditText
+            android:id="@+id/edCMNDDK"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="30dp"
+            android:background="@drawable/edittext_background"
+            android:drawableLeft="@drawable/idcard"
+            android:drawablePadding="@dimen/size10dp"
+            android:hint="@string/cmnd"
+            android:inputType="numberDecimal"
+            android:maxLength="9"
+            android:minHeight="48dp"
+            android:padding="@dimen/size10dp"
+            android:textColorHint="@color/colorGray"
+            tools:ignore="Autofill" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:layout_marginRight="30dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnDongYDK"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginTop="15dp"
+                android:layout_weight="1"
+                android:background="@color/hongdam"
+                android:text="@string/dongy"
+                android:textColor="@color/colorWhite"
+                tools:ignore="ButtonStyle" />
+
+            <Button
+                android:id="@+id/btnThoatDK"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginTop="15dp"
+                android:layout_weight="1"
+                android:background="#ecf3fd"
+                android:text="@string/thoat"
+                android:textColor="@color/backgroundtransparentBlack"
+                android:textStyle="bold"
+                tools:ignore="ButtonStyle" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

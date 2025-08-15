@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/hongsang">
+
+    <EditText
+        android:id="@+id/edSoLuongMonAn"
+        android:inputType="number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@color/colorWhite"
+        android:gravity="center"
+        android:hint="@string/soluong"
+        android:padding="12dp"
+        android:textColor="@color/colorBlack"
+        android:textColorHint="@color/colorGray"
+        tools:ignore="Autofill,TextFields" />
+
+    <Button
+        android:id="@+id/btnDongYThemSoLuong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/dongy"
+        android:textColor="@color/colorWhite"
+        android:background="@color/xanhsang" />
+
+</LinearLayout>

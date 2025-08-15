@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_centerHorizontal="true"
+    android:background="@color/xanhsang"
+    android:layout_centerVertical="true"
+
+    android:layout_height="match_parent">
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:layout_marginTop="80dp"
+        app:srcCompat="@drawable/logodangnhap" />
+
+
+
+    <EditText
+        android:id="@+id/edTenDangNhapDN"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="30dp"
+        android:textColorHint="@color/colorWhite"
+        android:backgroundTint="@color/colorWhite"
+        android:textSize="22dp"
+        android:hint="Tên đăng nhập "
+        android:singleLine="true"
+        android:inputType="textPersonName" />
+
+
+    <EditText
+        android:id="@+id/edMatKhauDN"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/colorWhite"
+        android:textColorHint="@color/colorWhite"
+        android:textSize="22dp"
+        android:ems="10"
+        android:password="true"
+        android:hint="Mật khẩu"
+        android:inputType="textPersonName" />
+
+    <Button
+        android:id="@+id/btnDongYDN"
+        android:textSize="20dp"
+        android:layout_width="210dp"
+        android:layout_marginTop="40dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bogooc"
+        android:backgroundTint="@null"
+        android:textColor="@color/logo"
+        android:textStyle="bold"
+        android:layout_height="55dp"
+        android:text="ĐĂNG NHẬP" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnDangKyDN"
+            android:layout_width="466dp"
+            android:layout_height="92dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="185dp"
+            android:backgroundTint="@color/hongsang"
+            android:text="Đăng Ký"
+            android:textColor="@color/colorWhite"
+            android:textSize="20dp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+
+</LinearLayout>

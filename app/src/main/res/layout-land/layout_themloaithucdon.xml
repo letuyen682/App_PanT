@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hongsang"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/edThemLoaiThucDon"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/colorWhite"
+        android:gravity="center"
+        android:hint="@string/tenloai"
+        android:padding="12dp"
+        android:textColor="@color/colorBlack"
+        android:textColorHint="@color/colorGray"
+        tools:ignore="Autofill,TextFields" />
+
+    <Button
+        android:id="@+id/btnDongYThemLoaiThucDon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@color/xanhsang"
+        android:text="@string/dongy"
+        android:textColor="@color/colorWhite" />
+
+</LinearLayout>
